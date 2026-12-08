@@ -166,6 +166,35 @@ Mechanical hinges, rubber O-rings, and sliding latches rapidly degrade, jam, and
 * **Commissioning / Open State (Controlled Thermal Liquefaction):** When the standby tunnel is ready to be commissioned for active use (or opened for cargo/drones), localized induction/resistive heating elements (or routed reactor waste heat) warm the frame perimeter. Once the pressurized interior side is equalized, the ice melts cleanly back into liquid water, which is drained via bottom sump channels into heated storage tanks for closed-loop reuse—leaving a completely unobstructed opening with zero exposed mechanical hardware.
 * **Emergency Isolation & Thermal Buffer:** The same mechanism functions as a fail-safe emergency bulkhead to isolate breached or damaged tunnel sections. Additionally, the high latent heat of fusion and specific heat capacity of the water/ice barrier act as a natural thermal buffer, stabilizing temperatures between the interior tunnel and the cryogenic crater floor.
 
+## 🧲 7. LUNAR MONITORING STATIONS: Drop-In Magnetic-Sleeve Sensor Core & Zero-Power Mechanical Memory
+
+To survive decades of extreme thermal cycling (+120 °C to -150 °C), cosmic radiation, and abrasive electrostatic regolith dust without electronic degradation or manual maintenance, autonomous lunar monitoring stations replace fragile circuit boards with a **modular, drone-replaceable Magnetic-Sleeve Sensor Core**:
+
+```text
+Side Cross-Section (Drop-In Magnetic-Sleeve Sensor Station):
+
+       [ TOP LIFTING RING / OPTICAL WINDOW ]  <-- Drone Claw & Laser Readout
+                  │
+       ┌──────────┴──────────┐
+       │  QUARTZ OUTER SHELL │  <-- Hermetic Dust & Thermal Shield
+       │  ┌───────────────┐  │
+       │  │ SLIDING MAGNET│  │  <-- Suspended on Low-Friction Quartz/BFRP Rod
+       │  │   SLEEVE (SmCo│  │      (Tracks seismic peaks, thermal cycles, tilt)
+       │  │  / ISRU Iron) │  │
+       │  └───────┬───────┘  │
+       │          ▼          │
+       │ [ RATCHET / FRICTION│  <-- 0-Watt Mechanical Peak-Hold Memory
+       │    MEMORY TRACK ]   │
+       └──────────┬──────────┘
+                  ▼
+       [ SINTERED REGOLITH BASE ] <-- Anchored into Lunar Surface
+```
+
+* **Zero-Power Mechanical Peak-Hold Memory:** Instead of continuous battery-powered data loggers that fail during the 14-day lunar night, the internal **magnetic sleeve** (constructed from high-Curie-point Samarium-Cobalt or locally sintered ISRU iron) slides along a precision fused-quartz guide rod in response to moonquakes, ground tilt, or thermal expansion ratchets. Micro-detents and calibrated magnetic friction hold the sleeve at its maximum displacement—recording peak environmental events passively at **0 Watts** until scanned.
+* **Contactless Optical & Inductive Drone Readout:** Roaming Mothership or Parasite drones interrogate the station without physical plugs or exposed contacts. A low-power inductive coil or laser interferometer reads the exact axial position of the internal magnetic sleeve right through the sealed quartz housing.
+* **Zero-Power External Magnet Reset (No Disassembly):** After logging the telemetry, the drone does not need to open the hermetic quartz shell or send an electrical reset pulse. By sweeping a calibrated **permanent magnet** (manufactured on-site via Lunar ISRU iron sintering) along the exterior of the housing, the drone inductively couples to the internal sleeve and slides it smoothly back to the zero-datum baseline—ready for the next measurement cycle.
+* **Plug-and-Play Drone Core Replacement:** Because the entire sensor assembly is packaged as a standardized drop-in cartridge with a top bayonet ring, any station damaged by micrometeoroids or extreme seismic shock can be lifted out and swapped with a fresh ISRU-fabricated cartridge by an autonomous drone in seconds.
+
 ---
 
 ## 📄 License
