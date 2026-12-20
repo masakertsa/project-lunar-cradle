@@ -214,8 +214,8 @@ flowchart LR
     style Moon fill:#334155,stroke:#cbd5e1,stroke-width:2px,color:#fff
 ```
 
-- **Earth-to-Orbit Launch & Recovery — [Project MagShot](https://github.com):** A propellantless electromagnetic vacuum launch rail utilizing 10-meter oblique expansion modules, 360° accordion magnetic suspension, sacrificial ice ablation shields, and liquid-immersion G-protection—paired with a freshwater bubble-aerated algae deceleration basin for zero-parachute Helium-3 capsule recovery.
-- **Station-to-Station Orbital Transfer — [Dual-Stage Water Shield](https://github.com):** A dedicated cislunar transfer vessel operating strictly between LEO and the Lunar Orbital Node without atmospheric entry—utilizing a 1.2-meter compartmentalized asteroid-water radiation shield, Cherenkov/Perovskite + Seebeck tandem energy harvesting, self-healing Shear-Thickening Fluid (STF) impact membranes, and AI-isolated quartz bioreactors.
+- **Earth-to-Orbit Launch & Recovery — [Project MagShot](https://github.com/masakertsa/project-magshot):** A propellantless electromagnetic vacuum launch rail utilizing 10-meter oblique expansion modules, 360° accordion magnetic suspension, sacrificial ice ablation shields, and liquid-immersion G-protection—paired with a freshwater bubble-aerated algae deceleration basin for zero-parachute Helium-3 capsule recovery.
+- **Station-to-Station Orbital Transfer — [Dual-Stage Water Shield](https://github.com/masakertsa/Dual-Stage-Water-Shield):** A dedicated cislunar transfer vessel operating strictly between LEO and the Lunar Orbital Node without atmospheric entry—utilizing a 1.2-meter compartmentalized asteroid-water radiation shield, Cherenkov/Perovskite + Seebeck tandem energy harvesting, self-healing Shear-Thickening Fluid (STF) impact membranes, and AI-isolated quartz bioreactors.
 
 ## 📄 License
 
