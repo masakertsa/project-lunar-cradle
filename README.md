@@ -196,6 +196,26 @@ Side Cross-Section (Drop-In Magnetic-Sleeve Sensor Station):
 * **Plug-and-Play Drone Core Replacement:** Because the entire sensor assembly is packaged as a standardized drop-in cartridge with a top bayonet ring, any station damaged by micrometeoroids or extreme seismic shock can be lifted out and swapped with a fresh ISRU-fabricated cartridge by an autonomous drone in seconds.
 
 ---
+## 🔗 8. END-TO-END CISLUNAR LOGISTICS ARCHITECTURE (COMPANION SYSTEMS)
+
+While **Project Lunar-Cradle** governs lunar orbital capture, autonomous ISRU harvesting, far-side energy generation, and cryogenic crater access, it is engineered as the lunar anchor of a unified, zero-propellant Earth–Moon logistics loop alongside two open-source companion architectures:
+
+```mermaid
+flowchart LR
+    Earth["🌍 EARTH SURFACE<br/>(Project MagShot)<br/>• 360° Magnetic Vacuum Rail<br/>• Liquid-Immersion G-Protection<br/>• Aerated Algae Splashdown Basin"]
+    Transit["🚀 CISLUNAR TRANSIT<br/>(Dual-Stage Water Shield)<br/>• 1.2 m Asteroid-Water Hull<br/>• Perovskite/Seebeck Tandem Power<br/>• AI-Isolated Quartz Bioreactors"]
+    Moon["🌕 LUNAR NODE & SURFACE<br/>(Project Lunar-Cradle)<br/>• Dual Skyhook Momentum Balance<br/>• Autonomous ISRU & Micro-Reactors<br/>• 0-Watt Magnetic & Ice Fail-Safes"]
+
+    Earth <-->|"Propellantless Launch &<br/>He-3 Capsule Recovery"| Transit
+    Transit <-->|"Station-to-Station Transfer<br/>(No Atmospheric Entry)"| Moon
+
+    style Earth fill:#0284c7,stroke:#cbd5e1,stroke-width:2px,color:#fff
+    style Transit fill:#475569,stroke:#cbd5e1,stroke-width:2px,color:#fff
+    style Moon fill:#334155,stroke:#cbd5e1,stroke-width:2px,color:#fff
+```
+
+- **Earth-to-Orbit Launch & Recovery — [Project MagShot](https://github.com):** A propellantless electromagnetic vacuum launch rail utilizing 10-meter oblique expansion modules, 360° accordion magnetic suspension, sacrificial ice ablation shields, and liquid-immersion G-protection—paired with a freshwater bubble-aerated algae deceleration basin for zero-parachute Helium-3 capsule recovery.
+- **Station-to-Station Orbital Transfer — [Dual-Stage Water Shield](https://github.com):** A dedicated cislunar transfer vessel operating strictly between LEO and the Lunar Orbital Node without atmospheric entry—utilizing a 1.2-meter compartmentalized asteroid-water radiation shield, Cherenkov/Perovskite + Seebeck tandem energy harvesting, self-healing Shear-Thickening Fluid (STF) impact membranes, and AI-isolated quartz bioreactors.
 
 ## 📄 License
 
