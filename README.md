@@ -171,6 +171,13 @@ Mechanical hinges, rubber O-rings, and sliding latches rapidly degrade, jam, and
 * **Commissioning / Open State (Controlled Thermal Liquefaction):** When the standby tunnel is ready to be commissioned for active use (or opened for cargo/drones), localized induction/resistive heating elements (or routed reactor waste heat) warm the frame perimeter. Once the pressurized interior side is equalized, the ice melts cleanly back into liquid water, which is drained via bottom sump channels into heated storage tanks for closed-loop reuse—leaving a completely unobstructed opening with zero exposed mechanical hardware.
 * **Emergency Isolation & Thermal Buffer:** The same mechanism functions as a fail-safe emergency bulkhead to isolate breached or damaged tunnel sections. Additionally, the high latent heat of fusion and specific heat capacity of the water/ice barrier act as a natural thermal buffer, stabilizing temperatures between the interior tunnel and the cryogenic crater floor.
 
+6.3. Hexagonal Surface Hub & Vertical Shaft Construction Cap
+
+Beyond horizontal tunnel sealing, the primary engineering driver for the phase-change ice door is protecting vertical access shafts during surface construction:
+• Dust- & Debris-Free Shaft Capping: After the vertical shaft is excavated to target depth, a 4-seam phase-change ice bulkhead seals the shaft collar at the surface. This solid, zero-watt ice cap prevents abrasive lunar regolith, sintered slag, and construction debris from falling down the shaft while surface operations proceed overhead.
+• Hexagonal Surface Enclosure & Mini-Skyhook Installation: With the vertical shaft safely capped, autonomous drones assemble an interlocking hexagonal structural enclosure (roofing slabs and perimeter walls) around the shaft collar and install the two-tier counterweight Mini-Skyhook elevator directly above the sealed opening.
+• Clean-Room Liquefaction & Subsurface Opening: Only after the hexagonal roof is sealed against external dust and the Mini-Skyhook is operational does localized thermal heating liquefy the ice cap—draining the water for closed-loop reuse and opening a pristine, debris-free vertical transit corridor straight into the underground tunnel network.
+
 ## 🧲 7. LUNAR MONITORING STATIONS: Drop-In Magnetic-Sleeve Sensor Core & Zero-Power Mechanical Memory
 
 To survive decades of extreme thermal cycling (+120 °C to -150 °C), cosmic radiation, and abrasive electrostatic regolith dust without electronic degradation or manual maintenance, autonomous lunar monitoring stations replace fragile circuit boards with a **modular, drone-replaceable Magnetic-Sleeve Sensor Core**:
